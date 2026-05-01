@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=Ubuntu:wght@400;500;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'PT Sans', sans-serif;
+  color: var(--text);
+  background: #1a1a1a;
+}
+
+a {
+  color: inherit;
+}
+
+h2 {
+  margin: 0 0 12px;
+  font-family: 'Ubuntu', sans-serif;
+  font-size: 50px;
+  line-height: 1;
+  transform: scale(0.5);
+  transform-origin: left center;
+}
+
+p {
+  margin: 8px 0;
+  font-size: 37px;
+  transform: scale(0.5);
+  transform-origin: left center;
+  line-height: 1.3;
+}

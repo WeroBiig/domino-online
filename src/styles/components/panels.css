@@ -1,0 +1,83 @@
+.card-form {
+  margin-top: 12px;
+  max-width: 600px;
+  background: #dcebcf;
+  border-radius: 6px;
+  border: 1px solid #b8c5a5;
+  padding: 16px;
+  display: grid;
+  gap: 8px;
+}
+
+.card-form label {
+  font-size: 30px;
+  transform: scale(0.5);
+  transform-origin: left center;
+}
+
+.card-form input,
+.card-form select,
+.card-form textarea {
+  border: 1px solid #c3c3c3;
+  border-radius: 5px;
+  padding: 8px 10px;
+  font-size: 16px;
+  font-family: inherit;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.wallet,
+.stats,
+.admin-cards > div {
+  border: 1px solid #c8ccb7;
+  border-radius: 6px;
+  background: #cfd5bf;
+  padding: 14px;
+}
+
+.wallet h3,
+.stats h3 {
+  margin: 0 0 8px;
+  font-size: 37px;
+  transform: scale(0.5);
+  transform-origin: left center;
+}
+
+.rating-table {
+  width: 100%;
+  border-collapse: collapse;
+  max-width: 540px;
+  background: #fff;
+}
+
+.rating-table th,
+.rating-table td {
+  border: 1px solid #bdbdbd;
+  padding: 8px 12px;
+  text-align: left;
+}
+
+.admin-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.admin-cards h4 {
+  margin: 0 0 6px;
+  font-size: 30px;
+  transform: scale(0.5);
+  transform-origin: left center;
+}
+
+@media (max-width: 1060px) {
+  .admin-cards,
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+}

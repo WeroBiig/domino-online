@@ -1,0 +1,240 @@
+.game-room {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  background: linear-gradient(160deg, #1a4aaa 0%, #0e2d7a 60%, #0a1f60 100%);
+  border-radius: 14px;
+  margin-top: 18px;
+  overflow: hidden;
+  min-height: 520px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45);
+}
+
+.gr-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 16px 6px;
+}
+
+.gr-leave-btn {
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 6px;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 6px 14px;
+  cursor: pointer;
+}
+
+.gr-self {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.gr-self-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+}
+
+.gr-self-name {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.gr-body {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  padding: 0 16px 10px;
+}
+
+.gr-rank-panel {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-self: start;
+  max-height: 340px;
+}
+
+.gr-rank-title {
+  background: #3a8ae8;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  text-align: center;
+  padding: 8px 10px;
+}
+
+.gr-rank-cols {
+  display: grid;
+  grid-template-columns: 2fr 2fr 1fr;
+  padding: 4px 12px;
+  font-size: 10px;
+  color: #3a8ae8;
+  font-weight: 700;
+  border-bottom: 1px solid #dde;
+  background: #f0f6ff;
+}
+
+.gr-rank-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow-y: auto;
+}
+
+.gr-rank-list li {
+  display: grid;
+  grid-template-columns: 28px 30px 1fr 20px 56px 24px;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 10px;
+  border-bottom: 1px solid #eef;
+  font-size: 13px;
+  color: #1a2a4a;
+}
+
+.gr-rank-me {
+  background: #1a6a5a;
+  color: #fff;
+}
+
+.gr-rank-me .gr-rank-cat,
+.gr-rank-me .gr-rank-score,
+.gr-rank-me .gr-rank-pos {
+  color: #9effd8;
+}
+
+.gr-rank-avatar,
+.gr-rank-badge,
+.gr-rank-score,
+.gr-rank-pos {
+  text-align: center;
+}
+
+.gr-rank-name {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.gr-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.gr-badge-svg {
+  width: 110px;
+  height: 110px;
+}
+
+.gr-rank-name-big {
+  color: #fff;
+  font-size: 22px;
+  font-weight: 700;
+  font-family: 'Ubuntu', sans-serif;
+}
+
+.gr-shop-btn {
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  border-radius: 12px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 10px 22px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.gr-shop-icon {
+  font-size: 32px;
+}
+
+.gr-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  gap: 16px;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.gr-modes {
+  display: flex;
+  gap: 10px;
+}
+
+.gr-mode {
+  background: rgba(255, 255, 255, 0.06);
+  border: 3px solid transparent;
+  border-radius: 12px;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 13px;
+  font-weight: 700;
+  padding: 10px 18px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  min-width: 80px;
+}
+
+.gr-mode.active {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: #ffffff;
+  color: #fff;
+}
+
+.gr-mode:hover:not(.active) {
+  border-color: rgba(255, 255, 255, 0.4);
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.gr-mode-icon {
+  font-size: 26px;
+}
+
+.gr-start-btn {
+  background: linear-gradient(180deg, #f5d84a 0%, #e8a820 100%);
+  border: 0;
+  border-radius: 14px;
+  color: #5a3a00;
+  font-size: 20px;
+  font-family: 'Ubuntu', sans-serif;
+  font-weight: 700;
+  padding: 14px 48px;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .gr-body {
+    grid-template-columns: 1fr;
+  }
+
+  .gr-rank-panel {
+    max-height: 220px;
+  }
+
+  .gr-footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

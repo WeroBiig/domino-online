@@ -1,0 +1,85 @@
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  border-bottom: 2px solid var(--line);
+  padding-bottom: 8px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.logo {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.brand h1 {
+  margin: 0;
+  font-family: 'Ubuntu', sans-serif;
+  font-size: 62px;
+  line-height: 1;
+  font-weight: 500;
+}
+
+.brand p {
+  margin: 2px 0 0;
+  font-size: 38px;
+  transform: scale(0.5);
+  transform-origin: left center;
+  white-space: nowrap;
+}
+
+.top-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+  padding-top: 10px;
+}
+
+.lang-switch {
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lang-switch select {
+  border: 1px solid #999;
+  background: #fff;
+  padding: 4px 8px;
+}
+
+.user-name {
+  font-size: 38px;
+  transform: scale(0.5);
+  transform-origin: right center;
+}
+
+@media (max-width: 1060px) {
+  .brand h1 {
+    font-size: 52px;
+  }
+
+  .logo {
+    width: 120px;
+    height: 120px;
+  }
+}
+
+@media (max-width: 760px) {
+  .topbar {
+    flex-direction: column;
+  }
+
+  .top-right {
+    align-items: flex-start;
+    padding-top: 0;
+  }
+}

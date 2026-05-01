@@ -1,0 +1,8 @@
+@import './variables.css';
+@import './global.css';
+@import './layout.css';
+@import './components/header.css';
+@import './components/sidebar.css';
+@import './components/lobby.css';
+@import './components/game-room.css';
+@import './components/panels.css';
