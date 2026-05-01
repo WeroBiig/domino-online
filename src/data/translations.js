@@ -82,6 +82,16 @@ export const translations = {
     mode3p: '3 игрока',
     mode4p: '4 игрока',
     grStart: 'Начать игру',
+    grBackMain: 'Вернуться в главное окно',
+    gbTitle: 'Игровое поле',
+    gbEmpty: 'Поле пока пустое. Сделайте первый ход.',
+    phTitle: 'Рука игрока',
+    ppTitle: 'Игроки за столом',
+    gcTitle: 'Игровой чат',
+    gcPlaceholder: 'Сообщение (mock)...',
+    gcSend: 'Отправить',
+    gsTurn: 'Ходит:',
+    gsStock: 'Костей в запасе:',
     panelNotImplemented: 'Раздел в разработке'
   },
   en: {
@@ -167,6 +177,16 @@ export const translations = {
     mode3p: '3 players',
     mode4p: '4 players',
     grStart: 'Start Game',
+    grBackMain: 'Back to main window',
+    gbTitle: 'Game Board',
+    gbEmpty: 'The board is empty. Make the first move.',
+    phTitle: 'Player Hand',
+    ppTitle: 'Players at Table',
+    gcTitle: 'Game Chat',
+    gcPlaceholder: 'Message (mock)...',
+    gcSend: 'Send',
+    gsTurn: 'Turn:',
+    gsStock: 'Tiles in stock:',
     panelNotImplemented: 'Section in progress'
   },
   es: {
@@ -252,6 +272,16 @@ export const translations = {
     mode3p: '3 jugadores',
     mode4p: '4 jugadores',
     grStart: 'Iniciar Juego',
+    grBackMain: 'Volver a la ventana principal',
+    gbTitle: 'Tablero de Juego',
+    gbEmpty: 'El tablero esta vacio. Haz el primer movimiento.',
+    phTitle: 'Mano del Jugador',
+    ppTitle: 'Jugadores en la Mesa',
+    gcTitle: 'Chat de Juego',
+    gcPlaceholder: 'Mensaje (mock)...',
+    gcSend: 'Enviar',
+    gsTurn: 'Turno:',
+    gsStock: 'Fichas en reserva:',
     panelNotImplemented: 'Seccion en desarrollo'
   }
 };
